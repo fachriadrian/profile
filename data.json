@@ -1,0 +1,45 @@
+{
+  "photo": "",
+  "name": "Fachri Adrian",
+  "role": "IT Support, UI/UX Designer, VR/AR Development",
+  "tagline": "S1 Teknologi Informasi - Universitas Sumatera Utara",
+  "about": "Lulusan Teknologi Informasi dengan pengalaman di bidang UI/UX Design,  Desain Grafis, dan Game & VR Development. Berfokus pada desain aplikasi dengan pendekatan fungsional dan user-centric. Saya sangat tertarik pada proses penyampaian pesan melalui desain grafis, pembuatan antarmuka (UI) yang intuitif dan elemen visual yang menarik, memastikan setiap pesan, informasi, serta fungsi produk dapat dikomunikasikan dengan efektif dan dipahami dengan baik oleh pengguna. Selalu bersemangat untuk terus belajar dan berkontribusi dalam berbagai proyek inovatif.",
+  "location": "Medan, Sumatera Utara",
+  "email": "fachriadrian46@gmail.com",
+  "cv": "https://docs.google.com/document/d/1F5ESGo2FTo4XjWP-glKGM47aWlfAvwiHhAXmGB9oSQA/edit?usp=sharing",
+  "skills": [
+    "Photoshop",
+    "Blender3D",
+    "Network",
+    "php",
+    "Phyton",
+    "Unity",
+    "Unreal Engine"
+  ],
+  "projects": [
+    {
+      "title": "Proyek Lorem",
+      "desc": "Lorem ipsum dolor sit amet, consectetur adipiscing.",
+      "url": "https://example.com"
+    },
+    {
+      "title": "Proyek Ipsum",
+      "desc": "Sed do eiusmod tempor incididunt ut labore.",
+      "url": "https://example.com"
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/fachriadrian"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/fachri_adrian"
+    },
+    {
+      "label": "WhatsApp",
+      "url": "http://wa.me/6282386942164"
+    }
+  ]
+}
